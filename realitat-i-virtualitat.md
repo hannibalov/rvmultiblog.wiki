@@ -1,4 +1,4 @@
-# Realitat i virtualitat
+## Català
 
 L’expressió *realitat mixta* és usada des dels seus inicis per a definir contextos d’interacció on es combinen el que anomenem «realitat» i el que anomenem «virtualitat». Però què és la realitat i què és la virtualitat? És difícil donar-ne una definició unívoca, perquè el llenguatge, el pensament i l’experiència sovint ens duen a conclusions aparentment contradictòries.
 
@@ -25,8 +25,7 @@ Actualment, quan gran part del món que coneixem està embolcallat per una capa 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, desembre 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Mite de la caverna: <https://www.wikisofia.cat/wiki/Mite_de_la_caverna> [[4](#quot4)]: Ingold, T. (2011b). «Walking with Dragons: an Anthropological Exploration on the Wild Side». Conferència dins el seminari «Cultura, Percepção e Ambiente» (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). «Computers to Acquire Control of the Physical World». *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
 
 ---
-
-# Realidad y virtualidad
+## Español
 
 La expresión *realidad mixta* se usa desde sus inicios para definir contextos de interacción donde se combinan lo que llamamos «realidad» y lo que llamamos «virtualidad». Pero, ¿qué es la realidad y qué es la virtualidad? Es difícil dar una definición unívoca, porque el lenguaje, el pensamiento y la experiencia a menudo nos llevan a conclusiones aparentemente contradictorias.
 
@@ -53,8 +52,7 @@ Actualmente, cuando gran parte del mundo que conocemos está envuelto por una ca
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, diciembre 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Mito de la caverna: <https://es.wikipedia.org/wiki/Alegor%C3%ADa_de_la_caverna> [[4](#quot4)]: Ingold, T. (2011b). «Walking with Dragons: an Anthropological Exploration on the Wild Side». Conferencia en el seminario «Cultura, Percepção e Ambiente» (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). «Computers to Acquire Control of the Physical World». *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
 
 ---
-
-# Reality and virtuality
+## English
 
 The expression *mixed reality* has been used since its inception to define interaction contexts where what we call "reality" and what we call "virtuality" are combined. But what is reality and what is virtuality? It is difficult to give a univocal definition, because language, thought, and experience often lead us to seemingly contradictory conclusions.
 
@@ -79,3 +77,9 @@ Currently, when much of the world we know is wrapped in a layer of software and 
 ### References:
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). "A Taxonomy of Mixed Reality Visual Displays". *IEICE Trans. Inf. & Syst.* (vol. E77-D, no. 12, December 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Allegory of the cave: <https://en.wikipedia.org/wiki/Allegory_of_the_cave> [[4](#quot4)]: Ingold, T. (2011b). "Walking with Dragons: an Anthropological Exploration on the Wild Side". Lecture in the seminar "Cultura, Percepção e Ambiente" (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). "Computers to Acquire Control of the Physical World". *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
+
+
+---
+
+**Navegació / Navegación / Navigation:**
+<br>🏠 [Home](Home) | Next: [El continu de la realitat mixta](el-continu-de-la-realitat-mixta) ➡️

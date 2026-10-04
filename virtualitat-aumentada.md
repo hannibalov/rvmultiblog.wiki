@@ -1,4 +1,4 @@
-# Virtualitat augmentada
+## Català
 
 Consisteix a augmentar l’entorn virtual amb estímuls procedents del món físic. Aquí la part digital ja té un pes determinant, però el món físic encara hi és present com a reforç. Podem trobar dos plantejaments molt diferents:
 
@@ -14,8 +14,7 @@ Un exemple d’entorn virtual augmentat amb una combinació de propietats físiq
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). «Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions». *Proceedings of the 6th International Conference in Through-life Engineering Services*. Universitat de Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
 
 ---
-
-# Virtualidad aumentada
+## Español
 
 Consiste en aumentar el entorno virtual con estímulos procedentes del mundo físico. Aquí la parte digital ya tiene un peso determinante, pero el mundo físico todavía está presente como refuerzo. Podemos encontrar dos planteamientos muy diferentes:
 
@@ -31,8 +30,7 @@ Un ejemplo de entorno virtual aumentado con una combinación de propiedades fís
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). «Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions». *Proceedings of the 6th International Conference in Through-life Engineering Services*. Universidad de Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
 
 ---
-
-# Augmented Virtuality
+## English
 
 It consists of augmenting the virtual environment with stimuli from the physical world. Here the digital part already has a determining weight, but the physical world is still present as a reinforcement. We can find two very different approaches:
 
@@ -46,3 +44,9 @@ An example of an augmented virtual environment with a combination of permanent a
 ### References:
 
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). "Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions". *Proceedings of the 6th International Conference in Through-life Engineering Services*. University of Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
+
+
+---
+
+**Navegació / Navegación / Navigation:**
+<br>⬅️ Prev: [Realitat augmentada](realitat-aumentada) | 🏠 [Home](Home) | Next: [Realitat virtual](realitat-virtual) ➡️

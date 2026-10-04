@@ -1,4 +1,4 @@
-# Realitat augmentada
+## Català
 
 La realitat augmentada consisteix en la superposició d’imatge digital damunt de la imatge procedent del món físic amb el resultat d’augmentar la nostra experiència del tangible mitjançant la incorporació d’elements intangibles [[1](#ref1)].
 
@@ -22,8 +22,7 @@ També podem distingir diferents modalitats de realitat augmentada en funció de
 ##### [[1](#quot1)]: «The Ultimate Guide to Augmented Reality (AR) Technology». *Reality technologies*: <http://www.realitytechnologies.com/augmented-reality> [[2](#quot2)]: Rosenberg, Louis B. (març 1993). «The use of Virtual Fixtures to Enhance Operator Performance in Time Delayed Teleoperation»: <http://www.dtic.mil/cgi-bin/GetTRDoc?Location=U2&doc=GetTRDoc.pdf&AD=ADA296363> [[3](#quot3)]: inFORM. Tangible Media Group: <https://tangible.media.mit.edu/project/inform/> [[4](#quot4)]: Kelly, K. (2016). «The Untold Story of Magic Leap, the World’s Most Secretive Startup». *Wired*: <https://www.wired.com/2016/04/magic-leap-vr/>
 
 ---
-
-# Realidad aumentada
+## Español
 
 La realidad aumentada consiste en la superposición de imagen digital sobre la imagen procedente del mundo físico con el resultado de aumentar nuestra experiencia de lo tangible mediante la incorporación de elementos intangibles [[1](#ref1)].
 
@@ -47,8 +46,7 @@ También podemos distinguir diferentes modalidades de realidad aumentada en func
 ##### [[1](#quot1)]: «The Ultimate Guide to Augmented Reality (AR) Technology». *Reality technologies*: <http://www.realitytechnologies.com/augmented-reality> [[2](#quot2)]: Rosenberg, Louis B. (marzo 1993). «The use of Virtual Fixtures to Enhance Operator Performance in Time Delayed Teleoperation»: <http://www.dtic.mil/cgi-bin/GetTRDoc?Location=U2&doc=GetTRDoc.pdf&AD=ADA296363> [[3](#quot3)]: inFORM. Tangible Media Group: <https://tangible.media.mit.edu/project/inform/> [[4](#quot4)]: Kelly, K. (2016). «The Untold Story of Magic Leap, the World’s Most Secretive Startup». *Wired*: <https://www.wired.com/2016/04/magic-leap-vr/>
 
 ---
-
-# Augmented Reality
+## English
 
 Augmented reality consists of the superimposition of digital images on top of images coming from the physical world, with the result of augmenting our experience of the tangible through the incorporation of intangible elements [[1](#ref1)].
 
@@ -70,3 +68,9 @@ We can also distinguish different types of augmented reality depending on the ty
 ### References:
 
 ##### [[1](#quot1)]: "The Ultimate Guide to Augmented Reality (AR) Technology". *Reality technologies*: <http://www.realitytechnologies.com/augmented-reality> [[2](#quot2)]: Rosenberg, Louis B. (March 1993). "The use of Virtual Fixtures to Enhance Operator Performance in Time Delayed Teleoperation": <http://www.dtic.mil/cgi-bin/GetTRDoc?Location=U2&doc=GetTRDoc.pdf&AD=ADA296363> [[3](#quot3)]: inFORM. Tangible Media Group: <https://tangible.media.mit.edu/project/inform/> [[4](#quot4)]: Kelly, K. (2016). "The Untold Story of Magic Leap, the World’s Most Secretive Startup". *Wired*: <https://www.wired.com/2016/04/magic-leap-vr/>
+
+
+---
+
+**Navegació / Navegación / Navigation:**
+<br>⬅️ Prev: [El continu de la realitat mixta](el-continu-de-la-realitat-mixta) | 🏠 [Home](Home) | Next: [Virtualitat augmentada](virtualitat-aumentada) ➡️
