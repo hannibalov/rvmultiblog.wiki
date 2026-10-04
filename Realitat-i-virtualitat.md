@@ -20,7 +20,7 @@ En aquesta publicació conservarem el terme *realitat* perquè apareix habitualm
 
 Actualment, quan gran part del món que coneixem està embolcallat per una capa de programari i de sensors i dispositius interconnectats [[5](#ref5)], és habitual viure immersos en experiències basades en estímuls d’origen analògic i digital simultàniament, com ara treballar a distància en entorns col·laboratius, conduir un automòbil dotat d’assistència basada en sensors, modular el ritme mentre correm segons la informació que ens proporciona el sistema que ens monitora el cos o bé augmentar digitalment i extreure informació addicional d’una etiqueta o de qualsevol publicació impresa amb un dispositiu mòbil. També és freqüent viure experiències en les quals el component físic té un pes determinant i transitar sense discontinuïtat fins a altres experiències en què els estímuls principals han estat generats digitalment.
 
-### Referències:
+**Referències:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, desembre 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Mite de la caverna: <https://www.wikisofia.cat/wiki/Mite_de_la_caverna> [[4](#quot4)]: Ingold, T. (2011b). «Walking with Dragons: an Anthropological Exploration on the Wild Side». Conferència dins el seminari «Cultura, Percepção e Ambiente» (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). «Computers to Acquire Control of the Physical World». *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
 
@@ -47,7 +47,7 @@ En esta publicación conservaremos el término *realidad* porque aparece habitua
 
 Actualmente, cuando gran parte del mundo que conocemos está envuelto por una capa de software y de sensores y dispositivos interconectados [[5](#ref5)], es habitual vivir inmersos en experiencias basadas en estímulos de origen analógico y digital simultáneamente, como trabajar a distancia en entornos colaborativos, conducir un automóvil dotado de asistencia basada en sensores, modular el ritmo mientras corremos según la información que nos proporciona el sistema que monitoriza nuestro cuerpo o bien aumentar digitalmente y extraer información adicional de una etiqueta o de cualquier publicación impresa con un dispositivo móvil. También es frecuente vivir experiencias en las que el componente físico tiene un peso determinante y transitar sin discontinuidad hacia otras experiencias en las que los estímulos principales han sido generados digitalmente.
 
-### Referencias:
+**Referencias:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, diciembre 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Mito de la caverna: <https://es.wikipedia.org/wiki/Alegor%C3%ADa_de_la_caverna> [[4](#quot4)]: Ingold, T. (2011b). «Walking with Dragons: an Anthropological Exploration on the Wild Side». Conferencia en el seminario «Cultura, Percepção e Ambiente» (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). «Computers to Acquire Control of the Physical World». *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
 
@@ -74,7 +74,7 @@ In this publication, we will keep the term *reality* because it regularly appear
 
 Currently, when much of the world we know is wrapped in a layer of software and interconnected sensors and devices [[5](#ref5)], it is common to live immersed in experiences based on stimuli of analog and digital origin simultaneously, such as teleworking in collaborative environments, driving a car equipped with sensor-based assistance, modulating pace while running according to information provided by a system monitoring our body, or digitally augmenting and extracting additional information from a label or any printed publication with a mobile device. It is also common to live experiences in which the physical component has a determining weight and transition without discontinuity to other experiences where the main stimuli have been digitally generated.
 
-### References:
+**References:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). "A Taxonomy of Mixed Reality Visual Displays". *IEICE Trans. Inf. & Syst.* (vol. E77-D, no. 12, December 1994). [[2](#quot2)]: *DIEC2. Diccionari de la llengua catalana versió 2*. Institut d’Estudis Catalans: <https://mdlc.iec.cat/> [[3](#quot3)]: Allegory of the cave: <https://en.wikipedia.org/wiki/Allegory_of_the_cave> [[4](#quot4)]: Ingold, T. (2011b). "Walking with Dragons: an Anthropological Exploration on the Wild Side". Lecture in the seminar "Cultura, Percepção e Ambiente" (Porto Alegre, 10/13.10.2011). [[5](#quot5)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.09.2001). "Computers to Acquire Control of the Physical World". *Gartner research report* (T-14-0301): <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world>
 

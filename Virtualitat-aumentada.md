@@ -9,7 +9,7 @@ Consisteix a augmentar l’entorn virtual amb estímuls procedents del món fís
 
 Un exemple d’entorn virtual augmentat amb una combinació de propietats físiques permanents i altres de modulades és el parc temàtic The Void [[2](#ref2)].
 
-### Referències:
+**Referències:**
 
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). «Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions». *Proceedings of the 6th International Conference in Through-life Engineering Services*. Universitat de Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
 
@@ -25,7 +25,7 @@ Consiste en aumentar el entorno virtual con estímulos procedentes del mundo fí
 
 Un ejemplo de entorno virtual aumentado con una combinación de propiedades físicas permanentes y otras moduladas es el parque temático The Void [[2](#ref2)].
 
-### Referencias:
+**Referencias:**
 
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). «Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions». *Proceedings of the 6th International Conference in Through-life Engineering Services*. Universidad de Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
 
@@ -41,7 +41,7 @@ It consists of augmenting the virtual environment with stimuli from the physical
 
 An example of an augmented virtual environment with a combination of permanent and modulated physical properties is the theme park The Void [[2](#ref2)].
 
-### References:
+**References:**
 
 ##### [[1](#quot1)]: Neges, Matthias; Adwernat, Stefan; Abramovici, Michael (2017). "Augmented Virtuality for Maintenance Training Simulation under Various Stress Conditions". *Proceedings of the 6th International Conference in Through-life Engineering Services*. University of Bremen, 07/08.11.2017: <https://ac.els-cdn.com/S2351978918300246/1-s2.0-S2351978918300246-main.pdf?_tid=5c4bddd2-1eb6-41e1-861d-2cbb79a18adc&acdnat=1520591256_1fba62722e57d951269cbdd27dae6d9c> [[2](#quot2)]: The Void: <https://www.thevoid.com/>
 

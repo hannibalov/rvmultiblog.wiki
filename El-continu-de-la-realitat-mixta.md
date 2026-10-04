@@ -25,7 +25,7 @@ Korn i altres [[4](#ref4)] han proposat incloure dins del continu noves categori
 * Virtualitat física (*phisical virtuality*): situacions amb les quals es pot viure una experiència virtual que després esdevé física, com ara personalitzar samarretes o tasses que finalment són impreses digitalment.
 * Virtualitat reflectida (*mirrored virtuality*): l’experiència de tenir la sensació que tot es pot veure des de tot arreu mitjançant un mirall del món físic, com ara la que proporcionen [Google Earth](https://www.google.es/intl/ca/earth/index.html) o [Google Maps](https://www.google.es/maps/).
 
-### Referències:
+**Referències:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, desembre 1994). [[2](#quot2)]: Portables: <https://en.wikipedia.org/wiki/Wearable_technology> [[3](#quot3)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.11.2001). «Computers to Acquire Control of the Physical World». *Gartner research report T-14-0301*: <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world> [[4](#quot4)]: Korn, Kim C.; Pine II, B. Joseph (2011). «From Reality to Virtuality and Everywhere in Between»: <https://hbr.org/2011/09/from-reality-to-virtuality-and> [[5](#quot5)]: Stacey, Sean (10.11.2006). «Undefining ARG». [Darrer accés: 19.02.2007]: <http://www.unfiction.com/compendium/2006/11/10/undefining-arg/> [[6](#quot6)]: Csikszentmihalyi, Mihaly (1975). «Beyond Boredom and Anxiety». Jossey-Bass: San Francisco, CA. 36.
 
@@ -57,7 +57,7 @@ Korn y otros [[4](#ref4)] han propuesto incluir dentro del continuo nuevas categ
 * Virtualidad física (*phisical virtuality*): situaciones con las cuales se puede vivir una experiencia virtual que después deviene física, como personalizar camisetas o tazas que finalmente son impresas digitalmente.
 * Virtualidad reflejada (*mirrored virtuality*): la experiencia de tener la sensación de que todo se puede ver desde todas partes mediante un espejo del mundo físico, como la que proporcionan [Google Earth](https://www.google.es/intl/es/earth/index.html) o [Google Maps](https://www.google.es/maps/).
 
-### Referencias:
+**Referencias:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). «A Taxonomy of Mixed Reality Visual Displays». *IEICE Trans. Inf. & Syst.* (vol. E77-D, núm. 12, diciembre 1994). [[2](#quot2)]: Wearables: <https://es.wikipedia.org/wiki/Tecnolog%C3%ADa_vestible> [[3](#quot3)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.11.2001). «Computers to Acquire Control of the Physical World». *Gartner research report T-14-0301*: <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world> [[4](#quot4)]: Korn, Kim C.; Pine II, B. Joseph (2011). «From Reality to Virtuality and Everywhere in Between»: <https://hbr.org/2011/09/from-reality-to-virtuality-and> [[5](#quot5)]: Stacey, Sean (10.11.2006). «Undefining ARG». [Último acceso: 19.02.2007]: <http://www.unfiction.com/compendium/2006/11/10/undefining-arg/> [[6](#quot6)]: Csikszentmihalyi, Mihaly (1975). «Beyond Boredom and Anxiety». Jossey-Bass: San Francisco, CA. 36.
 
@@ -89,7 +89,7 @@ Korn et al. [[4](#ref4)] have proposed including new categories within the conti
 * Physical virtuality: situations in which one can live a virtual experience that later becomes physical, such as customizing t-shirts or mugs that are finally digitally printed.
 * Mirrored virtuality: the experience of feeling that everything can be seen from everywhere through a mirror of the physical world, such as that provided by [Google Earth](https://www.google.com/earth/) or [Google Maps](https://www.google.com/maps/).
 
-### References:
+**References:**
 
 ##### [[1](#quot1)]: Milgram, P.; Kishino, F. (1994). "A Taxonomy of Mixed Reality Visual Displays". *IEICE Trans. Inf. & Syst.* (vol. E77-D, no. 12, December 1994). [[2](#quot2)]: Wearable technology: <https://en.wikipedia.org/wiki/Wearable_technology> [[3](#quot3)]: Magrassi, P.; Panarella, A.; Deighton, N.; Johnson, G. (28.11.2001). "Computers to Acquire Control of the Physical World". *Gartner research report T-14-0301*: <https://www.gartner.com/doc/341674/computers-acquire-control-physical-world> [[4](#quot4)]: Korn, Kim C.; Pine II, B. Joseph (2011). "From Reality to Virtuality and Everywhere in Between": <https://hbr.org/2011/09/from-reality-to-virtuality-and> [[5](#quot5)]: Stacey, Sean (10.11.2006). "Undefining ARG". [Last accessed: 19.02.2007]: <http://www.unfiction.com/compendium/2006/11/10/undefining-arg/> [[6](#quot6)]: Csikszentmihalyi, Mihaly (1975). "Beyond Boredom and Anxiety". Jossey-Bass: San Francisco, CA. 36.
 
